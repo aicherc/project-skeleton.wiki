@@ -1,8 +1,8 @@
 Welcome to the python-skeleton wiki!
 
 Table of Contents:
-* [Setting Up a Conda Virtual Environment](###Setting-Up-a-Conda-Virtual-Enviroment) 
-* [Developing a Python module with `setup.py`](###Developing-a-Python-module-with-`setup.py`)
+* [Setting Up a Conda Virtual Environment](#setting-up-a-conda-virtual-enviroment) 
+* [Developing a Python module with `setup.py`](#developing-a-python-module-with-setuppy)
 
 ## Using the Project Skeleton
 
