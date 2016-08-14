@@ -1,1 +1,0 @@
-This a new page for the python-skeleton wiki.
