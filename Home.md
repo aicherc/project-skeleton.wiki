@@ -1,34 +1,17 @@
 Welcome to the python-skeleton wiki!
 
 Table of Contents:
-* [Setting Up a Conda Virtual Environment](#setting-up-a-conda-virtual-environment) 
-* [Developing a Python module with `setup.py`](#developing-a-python-module-with-setuppy)
-* [Documenting Python Files with `sphinx`](#documenting-python-files-with-sphinx)
-* [Testing the Python module with `unittest`](#testing-the-python-module-with-unittest)
-* [Profiling the Python module](#profiling-the-python-module)
-* [Jupyter Notebook Workflow](#jupyter-notebook-workflow)
-* [C++ integration with Cythonize](#c-integration-with-cythonize)
-* [Building C++ Files with `cmake`](#building-c-files-with-cmake)
-* [Testing C++ Files with `CXX_TEST`](#testing-c-files-with-cxx_test)
+* [Setting Up a Conda Virtual Environment](Setting-Up-a-Conda-Virtual-Environment) 
+* [Developing a Python module with `setup.py`](Python-Module-Development#setting-up-a-python-module-for-development)
+* [Testing the Python module with `unittest`](Python-Module-Development#testing-a-python-module)
+* [Profiling the Python module](Python-Module-Development#profiling-a-python-module)
+* [Documenting Python Files with `sphinx`](Documenting-Python-Module)
+* [Jupyter Notebook Workflow](Jupyter-Notebook-Workflow)
+* [C++ integration with Cythonize](Interfacing-with-Cpp#using-cython-to-connect-cpp-to-python)
+* [Building C++ Files with `cmake`](Interfacing-with-Cpp#building-cpp)
+* [Testing C++ Files with `CXX_TEST`](Interfacing-with-Cpp#cpp-unit-test)
 
 
 --
-## Using the Project Skeleton
 
-### Setting Up a Conda Virtual Environment
-
-### Developing a Python module with `setup.py`
-
-### Documenting Python Files with `sphinx`
-
-### Testing the Python module with `unittest`
-
-### Profiling the Python module  
-
-## Jupyter Notebook Workflow
-
-## C++ integration with Cythonize
-
-### Building C++ Files with `cmake`
-
-### Testing C++ Files with `CXX_TEST`
+Project Structure
