@@ -2,8 +2,8 @@
 There are many different docstring style guidelines. 
 
 We choose to follow the Google style guide for readability:
-* [google style guide](https://google.github.io/styleguide/pyguide.html)
-* [sphinx example module](http://www.sphinx-doc.org/en/stable/ext/example_google.html)
+* [Google style guide](https://google.github.io/styleguide/pyguide.html)
+* [Sphinx example module](http://www.sphinx-doc.org/en/stable/ext/example_google.html)
 
 ## Auto-Doc Generation with `sphinx`
 To create 'html' and 'pdf' documentation of our module, we use [`sphinx`](http://www.sphinx-doc.org/en/stable/tutorial.html).
@@ -56,7 +56,8 @@ It looks like we just need to remember to call `python setup.py build_ext --inpl
 See [GitHub Example](https://github.com/abingham/cython-sphinx-example) or [Stackoverflow](http://stackoverflow.com/questions/10057476/how-do-i-use-sphinx-with-cython)
 
 
-
+### Automating Sphinx Publishing to Github Pages
+(http://www.willmcginnis.com/2016/02/29/automating-documentation-workflow-with-sphinx-and-github-pages/)
 
 
 
