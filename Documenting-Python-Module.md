@@ -46,6 +46,10 @@ Note that `sphinx-apidoc` will import each module in `<sourcedir>`.
 Useful `sphinx-apidoc` options (`--separate` for separate pages and `--private` to include all functions)
 
 
+### Documentation Output Formatting
+To change the html output style, change sthe `html_theme` value in `conf.py`.
+(http://www.sphinx-doc.org/en/stable/theming.html)
+
 
 
 ### Documentation for Cython Extensions
