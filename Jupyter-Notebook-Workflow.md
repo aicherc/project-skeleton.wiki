@@ -1,11 +1,15 @@
 ## Setting Up Jupyter Notebook
 ### Installation
 
+* Install with conda
+* Install for each virtual enviroment (?)
+* Install Jupyter Notebook Extensions
+
 ### Configuring for Version Control
 
 * Pre/Post Save hooks
-    * Post Save hook for generating `.py` and `.html` versions of the notebook
-    * Pre Save hook for scrubbing the `.ipynb` file (probably should do after...)
+    * Pre-save hook for generating `.py` and `.html` versions of the notebook
+    * Pre-Save hook for scrubbing the `.ipynb` file
 
 ## Notebook Recipe
 
