@@ -12,6 +12,7 @@ Table of Contents:
     * [C++ integration with Cythonize](Interfacing-with-Cpp#using-cython-to-connect-cpp-to-python)
     * [Building C++ Files with `cmake`](Interfacing-with-Cpp#building-cpp)
     * [Testing C++ Files with `CXX_TEST`](Interfacing-with-Cpp#cpp-unit-test)
+    * [Connecting `Numpy` to `Eigen`](Interfacing-with-Cpp#connecting-c-with-numpy-using-eigen)
 * *Notebook and Script Experiments*
     * [Jupyter Notebook Workflow](Jupyter-Notebook-Workflow)
 * *LaTeX*
