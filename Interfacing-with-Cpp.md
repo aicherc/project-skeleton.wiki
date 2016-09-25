@@ -1,7 +1,13 @@
 ## Using Cython to connect Cpp to Python
+First, install `cython` using conda (from within the project's virtual environment):
+```
+$ conda install cython
+```
+
+
 To build `cython` extensions for a python project, we must add the extension to `setup.py` and call
 ```
-$: python setup.py build_ext --inplace            # build cpp extension
+$ python setup.py build_ext --inplace            # build cpp extension
 ```
 This compiles and builds the `cpp` code and returns a dynamic library that can be linked to from `python`. 
 
@@ -39,4 +45,27 @@ To run the tests, build the project and call `make test` or use the command `cte
 I prefer to call `ctest --verbose` from the `build` folder.
 
 Don't forget you can run tests individually via the cxx_test executables (compiled in the `build\test` folder).
+
+## Connecting C++ with Numpy using Eigen
+We connect python's [`numpy`](http://www.numpy.org/) with C++ [`eigen`](http://eigen.tuxfamily.org/index.php?title=Main_Page) we use [`Eigency`](https://github.com/wouterboomsma/eigency).
+
+
+### Eigen
+First install `eigen` by downloading the most recent copy and using `cmake` to install it to `/usr/local/include/eigen3`.
+Read the `Install` guide in the archived tar file.
+For convenience, add syslinks from `eigen3` to `include`
+```
+$ cd /usr/local/include
+$ sudo ln -sf eigen3/Eigen Eigen
+```
+
+For more documentation on how to use `eigen`, read the docs [link](http://eigen.tuxfamily.org/dox/index.html) 
+and quickreference guide [link](http://eigen.tuxfamily.org/dox/group__QuickRefPage.html)
+
+### Eigency
+First install `eigency` by cloning the repo and calling `python setup.py install` (make sure `cython` is installed). Then read the [README.md](https://github.com/wouterboomsma/eigency/blob/master/README.md). 
+
+
+
+
 
