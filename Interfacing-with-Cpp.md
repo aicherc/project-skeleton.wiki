@@ -66,7 +66,7 @@ and quickreference guide [link](http://eigen.tuxfamily.org/dox/group__QuickRefPa
 ### Eigency
 First install `eigency` by cloning the repo and calling `python setup.py install` (make sure `cython` is installed). Then read the [README.md](https://github.com/wouterboomsma/eigency/blob/master/README.md). 
 
-
+Be aware that Eigen follows column-major format and Python/C++ follows row-major format, so transpose appropriately [link](https://github.com/wouterboomsma/eigency#storage-layout---why-arrays-are-sometimes-transposed).
 
 
 
