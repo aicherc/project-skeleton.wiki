@@ -40,7 +40,8 @@ To clean up the project, just remove the build folder.
 Adding new C++ sources, headers, and tests, requires modifying the appropriate `CMakeLists.txt` files.
 
 ## Cpp Unit Test
-The unit tests are written using the [CXX_TEST](http://cxxtest.com/guide.html#_overview) framework and are added to the `CMakeLists` using `FindCxxTest`.
+The unit tests are written using the [CXX_TEST](http://cxxtest.com/guide.html#_overview) framework and are added to the `CMakeLists` within the build directory (read up on CMake's [FindCxxTest](https://cmake.org/cmake/help/v3.0/module/FindCxxTest.html) module for additional details). Don't forget to link the relevant libraries from the `src` directory.
+
 To run the tests, build the project and call `make test` or use the command `ctest` (both from the build folder).
 I prefer to call `ctest --verbose` from the `build` folder.
 
