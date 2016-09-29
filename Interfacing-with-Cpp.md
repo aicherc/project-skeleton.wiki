@@ -84,7 +84,7 @@ First install `eigency` by cloning the repo and calling `python setup.py install
 
 Be aware that Eigen follows column-major format and Python/C++ follows row-major format, so transpose appropriately [link](https://github.com/wouterboomsma/eigency#storage-layout---why-arrays-are-sometimes-transposed).
 
-Don't forget to import `eigency` in the `.pyx` file by calling `from eigency.core cimport *`. The *cimport* is important.
+Don't forget to import `eigency` in the `.pyx` file by calling `from eigency.core cimport *`. The *cimport* is important. 
 
 
 
