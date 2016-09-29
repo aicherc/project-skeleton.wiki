@@ -18,6 +18,22 @@ The Cython wrapper is very similar to python, except objects can be statically t
 
 See [cython userguide](http://docs.cython.org/src/userguide/wrapping_CPlusPlus.html) for more details.
 
+Import notes:
+* The first two lines of a `.pyx` file are *important* and must specify the language and `.cpp` source files.
+  For example
+```
+# distutils: language = c++
+# distutils: sources = cython/src/<name>.cpp
+```
+* The `setup.py` file includes the Cython extensions using the `setuptools.Extension` class.
+  To get the dynamically linked libraries (`.so` files) to be in the appropriate folder use a dot `.` in the name. 
+  For example
+```
+extensions = [
+    Extension(name = "path.to.output.name", ... ), # Creates 'path/to/output/name.so'
+    ... ] 
+```
+
 ## Building Cpp
 The C++ code is stored in the `cython` folder.
 The header and source files are in `cython/src`.
@@ -67,6 +83,8 @@ and quickreference guide [link](http://eigen.tuxfamily.org/dox/group__QuickRefPa
 First install `eigency` by cloning the repo and calling `python setup.py install` (make sure `cython` is installed). Then read the [README.md](https://github.com/wouterboomsma/eigency/blob/master/README.md). 
 
 Be aware that Eigen follows column-major format and Python/C++ follows row-major format, so transpose appropriately [link](https://github.com/wouterboomsma/eigency#storage-layout---why-arrays-are-sometimes-transposed).
+
+Don't forget to import `eigency` in the `.pyx` file by calling `from eigency.core cimport *`. The *cimport* is important.
 
 
 
