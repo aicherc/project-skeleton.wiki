@@ -63,6 +63,21 @@ I prefer to call `ctest --verbose` from the `build` folder.
 
 Don't forget you can run tests individually via the cxx_test executables (compiled in the `build\test` folder).
 
+## Debugging Cpp with `gdb`
+To debug Cpp code we must build our libraries in 'debug' mode.
+```
+$ cd [...]/cython
+$ mkdir debug # folder to build in 'debug' mode.
+$ cd debug
+$ cmake -D CMAKE_BUILD_TYPE=Debug ..  # Setups up the Makefiles in the `build` directory
+$ make      # Compiles the code in the `debug` directory
+```
+
+By selecting the `CMAKE_BUILD_TYPE=Debug`, we build the cpp files with the `g++ -g -O0` flags, which allow for debugging with `gdb`.
+
+To debug an executable file (e.g. a CXXTest `my_tester`) call `$ gdb test/my_tester`.
+This will begin a `gdb` session. 
+
 ## Connecting C++ with Numpy using Eigen
 We connect python's [`numpy`](http://www.numpy.org/) with C++ [`eigen`](http://eigen.tuxfamily.org/index.php?title=Main_Page) we use [`Eigency`](https://github.com/wouterboomsma/eigency).
 
