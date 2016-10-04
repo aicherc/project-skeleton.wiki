@@ -98,6 +98,9 @@ and quickreference guide [link](http://eigen.tuxfamily.org/dox/group__QuickRefPa
 First install `eigency` by cloning the repo and calling `python setup.py install` (make sure `cython` is installed). Then read the [README.md](https://github.com/wouterboomsma/eigency/blob/master/README.md). 
 
 Be aware that Eigen follows column-major format and Python/C++ follows row-major format, so transpose appropriately [link](https://github.com/wouterboomsma/eigency#storage-layout---why-arrays-are-sometimes-transposed).
+The simplest solution is to make sure `np.ndarray` are in column-major format using the `np.asfortranarray` or `np.array(..., order = 'F')` options. 
+
+
 
 Don't forget to import `eigency` in the `.pyx` file by calling `from eigency.core cimport *`. The *cimport* is important. 
 
