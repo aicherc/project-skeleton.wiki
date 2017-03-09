@@ -15,6 +15,12 @@ $ source activate <env-name>
 $ source deactivate
 ```
 
+Python modules/packages can be installed using `conda` or `pip` after activating the environment.
+If using `conda`, then it is recommended to install packages from the `conda-forge` channel (more up-to-date)
+``` 
+$ conda config --add channels conda-forge
+```
+
 To check which virtual environments exist on the machine:
 ```
 $ conda env list
