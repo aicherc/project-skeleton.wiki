@@ -1,3 +1,4 @@
+### Creation
 Create a virtual environment for the project using `conda`
 ```
 $conda create --name <env-name> python
@@ -9,12 +10,14 @@ To install many modules at once, construct the environment using the `environmen
 $ conda create --name <env-name> --file <env-file>
 ```
 
+### Activation
 To activate/deactivate the virtual environment:
 ```
 $ source activate <env-name>
 $ source deactivate
 ```
 
+### Adding Modules
 Python modules/packages can be installed using `conda` or `pip` after activating the environment.
 If using `conda`, then it is recommended to install packages from the `conda-forge` channel (more up-to-date)
 ``` 
