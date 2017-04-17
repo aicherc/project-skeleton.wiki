@@ -2,8 +2,18 @@
 ### Installation
 
 * Install with conda
-* Install for each virtual enviroment (?)
 * Install Jupyter Notebook Extensions
+
+
+### Adding Conda Environments as Kernels
+See [IPython Kernel Install Documentation](http://ipython.readthedocs.io/en/stable/install/kernel_install.html).
+Essentially, the conda environment needs `ipykernel` installed and to call
+```
+source activate <myenv>
+python -m ipykernel install --user --name <myenv> --display-name "Python [<myenv>]"
+```
+where `<myenv>` should be replaced with the Conda environment name.
+
 
 ### Configuring for Version Control
 
