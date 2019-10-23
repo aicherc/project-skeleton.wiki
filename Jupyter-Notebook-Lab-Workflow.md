@@ -45,7 +45,7 @@ jupyter lab --no-browser --port=8889
 ```
 2. Open a SSH tunnel to `remote` for the specified port number
 ```
-ssh -N -f -L localhost:8889:localhost:8889 <user_name>@<remote>
+ssh -N -L localhost:8889:localhost:8889 <user_name>@<remote>
 ```
 3. Open up `localhost:8889` in the browser of your choice. Or copy the URL in the terminal from step 1. 
 
