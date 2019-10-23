@@ -1,8 +1,8 @@
-## Setting Up Jupyter Notebook
+## Setting Up Jupyter Notebook/Lab
 ### Installation
 
 * Install with conda
-* Install Jupyter Notebook Extensions
+* Install Jupyter Notebook/Lab Extensions
 
 ### Add Access to Conda Environment Kernels
 Install [`nb_conda`](https://github.com/Anaconda-Platform/nb_conda) extension to add conda environment to kernels.
@@ -34,6 +34,23 @@ Install extensions [https://github.com/ipython-contrib/jupyter_contrib_nbextensi
 * jupyter-vim bindings
 
 To format the output of the notebook
+
+### Working over SSH
+With an SSH connection, we can connect to a Jupyter Notebook or Lab running on a remote server.
+This consists of three steps:
+1. SSH to `remote` and run jupyter with the `--no-browser` option
+```
+ssh <user_name>@<remote>
+jupyter lab --no-browser --port=8889
+```
+2. Open a SSH tunnel to `remote` for the specified port number
+```
+ssh -N -f -L localhost:8889:localhost:8889 <user_name>@<remote>
+```
+3. Open up `localhost:8889` in the browser of your choice. Or copy the URL in the terminal from step 1. 
+
+
+
 
 
 ### Other Notes
