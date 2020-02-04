@@ -3,6 +3,10 @@
 
 * Install with conda
 * Install Jupyter Notebook/Lab Extensions
+  - jupyter toc extension
+  - jupytext extension
+  - jupyterlab vim bindings
+  - jupyterlab celltags
 
 ### Add Access to Conda Environment Kernels
 Install [`nb_conda`](https://github.com/Anaconda-Platform/nb_conda) extension to add conda environment to kernels.
@@ -19,10 +23,7 @@ where `<myenv>` should be replaced with the Conda environment name.
 
 ### Configuring for Version Control
 
-* Pre/Post Save hooks
-    * Pre-save hook for generating `.py` and `.html` versions of the notebook
-    * Pre-Save hook for scrubbing the `.ipynb` file
-
+Use `jupytext` extension
 
 ### Connecting across SSH
 To access jupyter notebooks on a remote machine follow the instructions [here](https://kawahara.ca/how-to-run-an-ipythonjupyter-notebook-on-a-remote-machine/).
